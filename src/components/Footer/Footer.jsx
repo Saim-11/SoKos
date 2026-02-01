@@ -21,8 +21,8 @@ const Footer = () => {
             <div className="container">
                 <div className="footer-main">
                     <div className="footer-brand">
-                        <Link to="/" className="footer-logo" style={{ display: 'flex', alignItems: 'center', gap: '15px', marginBottom: 'var(--spacing-md)' }}>
-                            <img src="/images/logo.png" alt="SoKos" style={{ height: '75px', width: 'auto' }} />
+                        <Link to="/" className="footer-logo" style={{ display: 'flex', alignItems: 'center', gap: '0', marginBottom: 'var(--spacing-md)' }}>
+                            <img src="/images/logo.png" alt="SoKos" style={{ height: '75px', width: 'auto', marginRight: '-5px' }} />
                             <span style={{ fontSize: '2.5rem', fontFamily: 'var(--font-heading)', fontWeight: '700', color: 'var(--rose-gold-dark)' }}>SoKos</span>
                         </Link>
                         <p>

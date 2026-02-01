@@ -29,13 +29,16 @@
 .logo {
     display: flex;
     align-items: center;
-    gap: var(--spacing-sm);
+    gap: 0;
+    /* No space between logo and text */
 }
 
 .logo-img {
     height: 85px;
     width: auto;
     object-fit: contain;
+    margin-right: -10px;
+    /* Slight overlap to ensure no visual space if image has padding */
 }
 
 .logo-text {
@@ -127,6 +130,10 @@
 
 /* Mobile Responsive */
 @media (max-width: 768px) {
+    .header-container {
+        padding: 0 var(--spacing-md);
+    }
+
     .nav-links {
         position: fixed;
         top: var(--header-height);
@@ -165,13 +172,22 @@
         cursor: pointer;
     }
 
+    .logo-img {
+        height: 45px;
+        margin-right: -5px;
+    }
+
     .logo-text {
-        font-size: 1.5rem;
+        font-size: 1.4rem;
         line-height: 1.1;
     }
 
     .logo-tagline {
         font-size: 0.55rem;
         letter-spacing: 1px;
+    }
+
+    .header-actions {
+        gap: var(--spacing-sm);
     }
 }
