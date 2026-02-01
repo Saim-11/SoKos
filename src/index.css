@@ -58,7 +58,7 @@
   --transition-slow: 500ms ease;
 
   /* Layout */
-  --header-height: 80px;
+  --header-height: 100px;
   --container-max: 1200px;
   --container-wide: 1400px;
 }

@@ -25,10 +25,8 @@ const Header = () => {
         <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
             <div className="header-container">
                 <Link to="/" className="logo" onClick={closeMobileMenu}>
-                    <div>
-                        <div className="logo-text">SoKos</div>
-                        <div className="logo-tagline">Glow with SoKos</div>
-                    </div>
+                    <img src="/images/logo.png" alt="SoKos" className="logo-img" />
+                    <span className="logo-text">SoKos</span>
                 </Link>
 
                 <nav className={`nav-links ${isMobileMenuOpen ? 'open' : ''}`}>

@@ -21,7 +21,10 @@ const Footer = () => {
             <div className="container">
                 <div className="footer-main">
                     <div className="footer-brand">
-                        <div className="logo-text">SoKos</div>
+                        <Link to="/" className="footer-logo" style={{ display: 'flex', alignItems: 'center', gap: '15px', marginBottom: 'var(--spacing-md)' }}>
+                            <img src="/images/logo.png" alt="SoKos" style={{ height: '75px', width: 'auto' }} />
+                            <span style={{ fontSize: '2.5rem', fontFamily: 'var(--font-heading)', fontWeight: '700', color: 'var(--rose-gold-dark)' }}>SoKos</span>
+                        </Link>
                         <p>
                             Discover the art of beauty with SoKos Cosmetics.
                             Premium, cruelty-free products designed to let your natural beauty shine.
